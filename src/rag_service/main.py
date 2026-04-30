@@ -20,7 +20,7 @@ app = FastAPI(title=settings.app_name, lifespan=lifespan)
 
 @app.get("/")
 async def root():
-    return {"service": settings.app_name, "status": "ok"}
+    return {"service": settings.app_name, "status": "running"}
 
 
 @app.get("/health")
